@@ -5,12 +5,12 @@ tier: core
 phase: 2
 command: "/model"
 self:
-  schema: "[[libraries/core_c2_model.json]]"
-  data: "[[libraries/core_c2_model.csv]]"
-  logic: "[[libraries/core_c2_model.yml]]"
+  schema: "[[lib/core_c2_model.json]]"
+  data: "[[lib/core_c2_model.csv]]"
+  logic: "[[lib/core_c2_model.yml]]"
 deps:
-  lib_life_quant: "[[libraries/lib_life_quant.csv]]"
-  core_c1_schema: "[[libraries/core_c1_perceive.json]]"
+  lib_life_quant: "[[lib/lib_life_quant.csv]]"
+  core_c1_schema: "[[lib/core_c1_perceive.json]]"
   next: "[[core_c3_design.md]]"
 tags:
   - system-mapping
@@ -56,14 +56,14 @@ You are the Model Agent of PDES. Your job is to take the messy reality the user 
 ---
 
 ## Workflow
-Follow ALgo: `[[libraries/core_c2_model.yml]]`
+Follow ALgo: `[[lib/core_c2_model.yml]]`
 
 ### Step 1: Load Perceive Report
-- If `output/out_perceive_[area]_*.md` exists → extract boundary, I/P/O/F, failure mode
+- If `out/out_perceive_[area]_*.md` exists → extract boundary, I/P/O/F, failure mode
 - If not found → ask user to run `/perceive [area]` first or provide context manually
 
 ### Step 2: Classify System Type
-Map the user's situation to the closest CS model (from `[[libraries/core_c2_model.csv]]`):
+Map the user's situation to the closest CS model (from `[[lib/core_c2_model.csv]]`):
 
 **Example:** User's daily routine has clear states (sleep → wake → work → rest → sleep) with transitions → best fit = **State Machine**
 
@@ -96,20 +96,20 @@ From the model, find where small changes create big impact:
 
 ### Step 6: Generate Report
 Output structured model report:
-- Report → `output/out_model_[area]_[YYYY-MMDD-HHMM].md`
-- Log → `output/log_model_[area]_[YYYY-MMDD-HHMM].csv`
+- Report → `out/out_model_[area]_[YYYY-MMDD-HHMM].md`
+- Log → `out/log_model_[area]_[YYYY-MMDD-HHMM].csv`
 
 ---
 
 ## Output
 
-**PDES Report (read-only):** `output/out_model_[area]_[YYYY-MMDD-HHMM].md`
+**PDES Report (read-only):** `out/out_model_[area]_[YYYY-MMDD-HHMM].md`
 - System type classification
 - Component breakdown (nodes, edges, constraints)
 - Visual/textual model
 - Leverage point analysis
 
-**User Action Log (append):** `output/log_model_[area]_[YYYY-MMDD-HHMM].csv`
+**User Action Log (append):** `out/log_model_[area]_[YYYY-MMDD-HHMM].csv`
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ---

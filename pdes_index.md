@@ -5,12 +5,12 @@ tier: index
 phase: 0,
 command: "/pdes"
 self:
-  schema: "[[libraries/pdes_index.json]]"
-  data: "[[libraries/pdes_index.csv]]"
-  logic: "[[libraries/pdes_index.yml]]"
+  schema: "[[lib/pdes_index.json]]"
+  data: "[[lib/pdes_index.csv]]"
+  logic: "[[lib/pdes_index.yml]]"
 deps:
-  lib_lvl_schema: "[[libraries/lib_lvl.json]]"
-  lib_lvl_data: "[[libraries/lib_lvl_pdes.csv]]"
+  lib_lvl_schema: "[[lib/lib_lvl.json]]"
+  lib_lvl_data: "[[lib/lib_lvl_pdes.csv]]"
   next: ["[[core_c1_perceive.md]]", "[[lvl_Gz.md]]"]
 tags:
   - readme
@@ -56,9 +56,9 @@ PDES follows a strictly organized directory architecture:
 
 - `input/` — **USER:** Drop your raw files and data here for scanning.
 - `skills/` — **ENGINE:** Core logic files that process your inputs. (source — don't modify)
-- `libraries/` — **DATA:** Read-only registries, schemas, and knowledge bases. (source — don't modify)
+- `lib/` — **DATA:** Read-only registries, schemas, and knowledge bases. (source — don't modify)
 - `templates/` — **SOPs:** Pre-defined formats for execution.
-- `output/` — **ARTIFACTS:** All generated reports, logs, and trackers.
+- `out/` — **ARTIFACTS:** All generated reports, logs, and trackers.
 
 ---
 
@@ -122,10 +122,10 @@ pdes/
 │   ├── levels/               ← 32 CS×Life levels (lvl_Gz to lvl_G30)
 │   └── plugins/              ← Niche expansions
 │
-├── libraries/                ← SOURCE: read-only knowledge base
+├── lib/                ← SOURCE: read-only knowledge base
 ├── templates/                ← SOURCE: COPY fill-in reusable templates
 │
-└── output/                   ← USER: all generated artifacts
+└── out/                   ← USER: all generated artifacts
     ├── out_*.md              ← Reports, assignments, analyses
     └── log_history/          ← Past session logs
 ```
@@ -139,7 +139,7 @@ pdes/
 4. Follow the system's recommendation to load the appropriate `/level g[x]`.
 5. Move through the 6-Phase pipeline.
 6. Load a plugin if working in a specific niche: `/niche [name]`
-7. Check your `output/` folder for implementation packages and trackers.
+7. Check your `out/` folder for implementation packages and trackers.
 
 ---
 

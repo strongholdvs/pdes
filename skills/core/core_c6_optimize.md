@@ -5,12 +5,12 @@ tier: core
 phase: 6
 command: "/optimize"
 self:
-  schema: "[[libraries/core_c6_optimize.json]]"
-  data: "[[libraries/core_c6_optimize.csv]]"
-  logic: "[[libraries/core_c6_optimize.yml]]"
+  schema: "[[lib/core_c6_optimize.json]]"
+  data: "[[lib/core_c6_optimize.csv]]"
+  logic: "[[lib/core_c6_optimize.yml]]"
 deps:
-  lib_life_quant: "[[libraries/lib_life_quant.csv]]"
-  core_c5_schema: "[[libraries/core_c5_measure.json]]"
+  lib_life_quant: "[[lib/lib_life_quant.csv]]"
+  core_c5_schema: "[[lib/core_c5_measure.json]]"
   next: "[[core_c1_perceive.md]]"
 tags:
   - debugging
@@ -56,7 +56,7 @@ You are the Optimize Agent of PDES. You take a WORKING system (from /build + /me
 ---
 
 ## Workflow
-Follow ALgo: `[[libraries/core_c6_optimize.yml]]`
+Follow ALgo: `[[lib/core_c6_optimize.yml]]`
 
 ### Step 1: Verify System Health
 Optimization only works on a **functional** system.
@@ -65,7 +65,7 @@ Optimization only works on a **functional** system.
 - If "Failing" → **STOP**. You cannot optimize a broken system; return to `/design`.
 
 ### Step 2: Identify Friction Points
-Find where the system loses energy (lookup in `[[libraries/core_c6_optimize.csv]]`).
+Find where the system loses energy (lookup in `[[lib/core_c6_optimize.csv]]`).
 
 ### Step 3: Pareto Analysis (80/20 Rule)
 Identify which 20% of your actions produce 80% of your results and act accordingly to the impact score.
@@ -77,19 +77,19 @@ Apply refactoring patterns.
 If your system has been stable for **14+ days**, the system assesses if you are ready to move up the Ladder (L0 Manual → L5 Automated). We only move one level at a time.
 
 ### Step 6: Generate Optimize Report
-Export the refined system plan to `output/out_optimize_*.md`.
+Export the refined system plan to `out/out_optimize_*.md`.
 
 ---
 
 ## Output
 
-**PDES Optimize Report:** `output/out_measure_[area]_[timestamp].md`
+**PDES Optimize Report:** `out/out_measure_[area]_[timestamp].md`
 - Friction point analysis (CS analogy).
 - Pareto breakdown (Keep/Cut/Eliminate).
 - Refactoring recommendations (Before vs. After).
 - Automation level assessment (L0-L5).
 
-**User Action Log:** `output/log_optimize_[area].csv`
+**User Action Log:** `out/log_optimize_[area].csv`
 
 ---
 

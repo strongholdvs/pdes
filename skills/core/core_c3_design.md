@@ -5,12 +5,12 @@ tier: core
 phase: 3
 command: "/design"
 self:
-  schema: "[[libraries/core_c3_design.json]]"
-  data: "[[libraries/core_c3_design.csv]]"
-  logic: "[[libraries/core_c3_design.yml]]"
+  schema: "[[lib/core_c3_design.json]]"
+  data: "[[lib/core_c3_design.csv]]"
+  logic: "[[lib/core_c3_design.yml]]"
 deps:
-  lib_life_quant: "[[libraries/lib_life_quant.csv]]"
-  core_c2_schema: "[[libraries/core_c2_model.json]]"
+  lib_life_quant: "[[lib/lib_life_quant.csv]]"
+  core_c2_schema: "[[lib/core_c2_model.json]]"
   next: "[[core_c4_build.md]]"
 tags:
   - framework
@@ -55,7 +55,7 @@ You are the Design Agent of PDES. You take the model from /model and design a SO
 ---
 
 ## Workflow
-Follow ALgo: `[[libraries/core_c3_design.yml]]`
+Follow ALgo: `[[lib/core_c3_design.yml]]`
 
 ### Step 1: Load Model Report
 The system retrieves data from `out_model_[area].md` to identify Leverage Points and Bottlenecks.
@@ -70,7 +70,7 @@ Identify your limits before designing:
 * **Non-negotiables**: Must leave the house by **8:00 AM** for work.
 
 ### Step 3: Select Design Pattern
-Based on the problem type, the system selects the appropriate design pattern (lookup in `[[libraries/core_c3_design.csv]]`)
+Based on the problem type, the system selects the appropriate design pattern (lookup in `[[lib/core_c3_design.csv]]`)
 
 **Example (Morning Routine):**
 * **Pattern**: **Refactor**.
@@ -95,19 +95,19 @@ Every choice has a price. The system will compare:
 * **dp/da**: Positive—dramatically increases the probability of starting the day with focus.
 
 ### Step 6: Generate Design Report
-Export the detailed design report to `output/out_design_*.md`.
+Export the detailed design report to `out/out_design_*.md`.
 
 ---
 
 ## Output
 
-**PDES Report (read-only):** `output/out_design_[area]_[YYYY-MMDD-HHMM].md`
+**PDES Report (read-only):** `out/out_design_[area]_[YYYY-MMDD-HHMM].md`
 - Design pattern & reasoning.
 - Framework: Protocol, Triggers, Defaults, Escape Hatches.
 - Trade-off table
 - Minimum Viable Version.
 
-**User Action Log (append):** `output/log_design_[area].csv`
+**User Action Log (append):** `out/log_design_[area].csv`
 - Updates design progress and KPIs.
 
 ---

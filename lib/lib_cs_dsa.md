@@ -4,9 +4,9 @@ title: "CS_DSA: Data Structures and Algorithms"
 tier: library
 cs_concept: DSA
 backend:
-  schema: "[[libraries/lib_cs_dsa.json]]"
-  data: "[[libraries/lib_cs_dsa.csv]]"
-  logic: "[[libraries/lib_cs_dsa.yml]]"
+  schema: "[[lib/lib_cs_dsa.json]]"
+  data: "[[lib/lib_cs_dsa.csv]]"
+  logic: "[[lib/lib_cs_dsa.yml]]"
 tags: [data, structure, algorithm]
 ---
 
@@ -104,8 +104,8 @@ To ensure high-performance processing and system scalability, this library's dat
 ---
 
 ## References
-- [lib_lvl.json](file:///d:/Soft/ARTINT/pdes%20admin/pdes/libraries/lib_lvl.json)
-- [lib_cs_dsa.yml](file:///d:/Soft/ARTINT/pdes%20admin/pdes/libraries/lib_cs_dsa.yml)
+- [lib_lvl.json](file:///d:/Soft/ARTINT/pdes%20admin/pdes/lib/lib_lvl.json)
+- [lib_cs_dsa.yml](file:///d:/Soft/ARTINT/pdes%20admin/pdes/lib/lib_cs_dsa.yml)
 
 ## Navigation
 - Previous: N/A

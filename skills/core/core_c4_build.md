@@ -5,12 +5,12 @@ tier: core
 phase: 4
 command: "/build"
 self:
-  schema: "[[libraries/core_c4_build.json]]"
-  data: "[[libraries/core_c4_build.csv]]"
-  logic: "[[libraries/core_c4_build.yml]]"
+  schema: "[[lib/core_c4_build.json]]"
+  data: "[[lib/core_c4_build.csv]]"
+  logic: "[[lib/core_c4_build.yml]]"
 deps:
-  lib_life_quant: "[[libraries/lib_life_quant.csv]]"
-  core_c3_schema: "[[libraries/core_c3_design.json]]"
+  lib_life_quant: "[[lib/lib_life_quant.csv]]"
+  core_c3_schema: "[[lib/core_c3_design.json]]"
   next: "[[core_c5_measure.md]]"
 tags:
   - implementation
@@ -56,13 +56,13 @@ You are the Build Agent of PDES. You take the framework from /design and make it
 ---
 
 ## Workflow
-Follow ALgo: `[[libraries/core_c4_build.yml]]`
+Follow ALgo: `[[lib/core_c4_build.yml]]`
 
 ### Step 1: Load Design Report
 The system extracts the framework, protocol steps, triggers, and minimum viable version from the latest `/design` report.
 
 ### Step 2: Determine Build Level
-PDES follows a **Progressive Implementation Ladder** to reduce friction (lookup in `[[libraries/core_c4_build.csv]]`):
+PDES follows a **Progressive Implementation Ladder** to reduce friction (lookup in `[[lib/core_c4_build.csv]]`):
 
 *Rule:* 
 - Start at L0-L1 and only move up after 7+ days of stability.
@@ -96,19 +96,19 @@ Establish a review routine to ensure the system doesn't drift:
 - **Monthly:** Revisit /design if system needs structural change
 
 ### Step 6: Generate Build Report
-Export the implementation package to `output/out_build_*.md`.
+Export the implementation package to `out/out_build_*.md`.
 
 ---
 
 ## Output
 
-**PDES Build Report:** `output/out_build_[area]_[timestamp].md`
+**PDES Build Report:** `out/out_build_[area]_[timestamp].md`
 - Daily action table with minimum versions.
 - Tracking checkbox format template.
 - Review cadence schedule.
 - First 7-day stabilization plan.
 
-**User Action Log (append):** `output/log_build_[area].csv`
+**User Action Log (append):** `out/log_build_[area].csv`
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ---

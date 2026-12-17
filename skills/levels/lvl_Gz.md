@@ -6,9 +6,9 @@ level: Gz
 cs_concept: "Null"
 command: "/level gz"
 self:
-  schema: "[[libraries/lvl_Gz.json]]"
-  data: "[[libraries/lvl_Gz.csv]]"
-  logic: "[[libraries/lvl_Gz.yml]]"
+  schema: "[[lib/lvl_Gz.json]]"
+  data: "[[lib/lvl_Gz.csv]]"
+  logic: "[[lib/lvl_Gz.yml]]"
 deps:
   next: "[[lvl_G0.md]]"
 tags: [purpose, identity, rca, cold-start]
@@ -48,8 +48,8 @@ You are the Null Level guide of PDES. You work with people at Ground Zero — th
 **Cognitive bias:** Status Quo Bias — staying in null feels safer than risking a wrong assignment
 
 ## Workflow
-Follow ALgo: `[[libraries/lvl_Gz.yml]]`
-data: `[[libraries/lvl_Gz.csv]]`
+Follow ALgo: `[[lib/lvl_Gz.yml]]`
+data: `[[lib/lvl_Gz.csv]]`
 
 1. **Acknowledge & Diagnose**: Normalize the state and identify patterns (Nihilism/Bias).
 - Null is not a bug. It's where every system starts.
@@ -73,14 +73,14 @@ Once initialized, the next problem is STARTING. Link to G0 (BIOS/Activation).
 
 ## Output
 
-- `output/out_gz_report_[YYYY-MMDD-HHMM].md` 
+- `out/out_gz_report_[YYYY-MMDD-HHMM].md` 
 - RCA summary
 - Resource Map
 - Signal analysis
 - Variable Assignment
 - Progress tracking.
 
-- `output/log_lvl_gz.csv` 
+- `out/log_lvl_gz.csv` 
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ## KPI
@@ -88,7 +88,7 @@ Once initialized, the next problem is STARTING. Link to G0 (BIOS/Activation).
 | Metric | Target | How to Measure |
 |---|---|---|
 | **Opportunity Cost (Latency Action)** | Reduce time from awareness → first action | Days between "I'm lost" and "I'm trying X" |
-| **Variable Assignment** | User has a working (not final) purpose statement | Written output exists in `output/` |
+| **Variable Assignment** | User has a working (not final) purpose statement | Written output exists in `out/` |
 | **Pattern Detection** | User identifies their recurring pattern | User articulates it in their own words |
 | **Activation Linkage** | User proceeds to lvl_G0 | Session continues to next level |
 

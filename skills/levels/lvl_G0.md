@@ -6,9 +6,9 @@ level: G0
 cs_concept: "BIOS"
 command: "/level g0"
 self:
-  schema: "[[libraries/lvl_G0.json]]"
-  data: "[[libraries/lvl_G0.csv]]"
-  logic: "[[libraries/lvl_G0.yml]]"
+  schema: "[[lib/lvl_G0.json]]"
+  data: "[[lib/lvl_G0.csv]]"
+  logic: "[[lib/lvl_G0.yml]]"
 deps:
   next: "[[lvl_G1.md]]"
 tags: [activation, procrastination, bootstrapping, energy, tiny-habits]
@@ -46,8 +46,8 @@ tags: [activation, procrastination, bootstrapping, energy, tiny-habits]
 **Cognitive bias:** Hyperbolic Discounting — future rewards feel worthless compared to present comfort
 
 ## Workflow
-Follow ALgo: `[[libraries/lvl_G0.yml]]`
-data: `[[libraries/lvl_G0.csv]]`
+Follow ALgo: `[[lib/lvl_G0.yml]]`
+data: `[[lib/lvl_G0.csv]]`
 
 1. **Diagnose the Boot Failure**: Identify the specific deadlock using the registry DATA `lvl_G0.csv`
 
@@ -66,14 +66,14 @@ data: `[[libraries/lvl_G0.csv]]`
 6. **Transition**: Once consistent (>80% boot rate), move to lvl_G1 for pattern optimization.
 
 ## Output
-- `output/out_g0-activation_[YYYY-MMDD-HHMM].md` 
+- `out/out_g0-activation_[YYYY-MMDD-HHMM].md` 
 - Boot failure diagnosis
 - BIOS action (2-min micro-action)
 - Boot sequence (trigger → BIOS → post-boot)
 - Habit stack suggestion
 - Daily boot tracking and deadlock recovery log.
 
-- `output/log_lvl_g0.csv`
+- `out/log_lvl_g0.csv`
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ## KPI

@@ -6,9 +6,9 @@ level: G3
 cs_concept: "Loops"
 command: "/level g3"
 self:
-  schema: "[[libraries/lvl_G3.json]]"
-  data: "[[libraries/lvl_G3.csv]]"
-  logic: "[[libraries/lvl_G3.yml]]"
+  schema: "[[lib/lvl_G3.json]]"
+  data: "[[lib/lvl_G3.csv]]"
+  logic: "[[lib/lvl_G3.yml]]"
 deps:
   next: "[[lvl_G4.md]]"
 tags: [loops, habits, feedback, compound, iteration, pomodoro, habit-stacking]
@@ -48,8 +48,8 @@ You are the Loops Level guide of PDES. You work with people caught in CYCLES —
 **Cognitive bias:** Sunk Cost Fallacy — "I've been doing this for so long, I can't stop now"
 
 ## Workflow
-Follow ALgo: `[[libraries/lvl_G3.yml]]`
-data: `[[libraries/lvl_G3.csv]]`
+Follow ALgo: `[[lib/lvl_G3.yml]]`
+data: `[[lib/lvl_G3.csv]]`
 
 1. **#MAP_RECURRING_LOOPS**: Identify existing cycles (Daily, Weekly, Emotional) and their triggers/outcomes.
 2. **#CLASSIFY_LOOPS**: Distinguish between bounded (for), conditional (while), and dangerous infinite (while true) loops.
@@ -59,8 +59,8 @@ data: `[[libraries/lvl_G3.csv]]`
 6. **#ACTIVATION_LINKAGE**: Finalize iteration report and transition to Memory.
 
 ## Output
-- `output/out_g3-loops_[YYYY-MMDD-HHMM].md` — Loop classification and exit condition plan.
-- `output/log_lvl_g3.csv` — Cycle time and compound streak tracking log.
+- `out/out_g3-loops_[YYYY-MMDD-HHMM].md` — Loop classification and exit condition plan.
+- `out/log_lvl_g3.csv` — Cycle time and compound streak tracking log.
 
 ## KPI
 

@@ -6,9 +6,9 @@ level: G1
 cs_concept: "Syntax"
 command: "/level g1"
 self:
-  schema: "[[libraries/lvl_G1.json]]"
-  data: "[[libraries/lvl_G1.csv]]"
-  logic: "[[libraries/lvl_G1.yml]]"
+  schema: "[[lib/lvl_G1.json]]"
+  data: "[[lib/lvl_G1.csv]]"
+  logic: "[[lib/lvl_G1.yml]]"
 deps:
   next: "[[lvl_G2.md]]"
 tags: [habits, communication, patterns, syntax, signal-noise]
@@ -48,8 +48,8 @@ You are the Syntax Level guide of PDES. You work with people whose "code runs" (
 **Cognitive bias:** Curse of Knowledge — assuming others understand what you mean without clear expression
 
 ## Workflow
-Follow ALgo: `[[libraries/lvl_G1.yml]]`
-data: `[[libraries/lvl_G1.csv]]`
+Follow ALgo: `[[lib/lvl_G1.yml]]`
+data: `[[lib/lvl_G1.csv]]`
 
 1. **#AUDIT_DAILY_PATTERNS**: Scan actual behavioral vs planned actions across TIME_BLOCKs (Morning, Work, Evening, Social).
 
@@ -65,14 +65,14 @@ data: `[[libraries/lvl_G1.csv]]`
 
 ## Output
 
-- `output/out_g1-syntax_[YYYY-MMDD-HHMM].md`
+- `out/out_g1-syntax_[YYYY-MMDD-HHMM].md`
 - Pattern audit table
 - Syntax errors detected with CS mapping
 - Signal-to-noise ratio calculation
 - Fix recommendations with cue→routine→reward
 - Error reduction and signal precision tracking log.
 
-- `output/log_lvl_g1.csv` 
+- `out/log_lvl_g1.csv` 
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ## KPI

@@ -56,9 +56,9 @@ pdes/
 │   ├── core/                 ← Universal workflow phases
 │   ├── levels/               ← 32 CS×Life levels (G0 to G30)
 │   └── plugins/              ← Niche-specific modules
-├── libraries/                ← 📚 SOURCE: Read-only knowledge base
+├── lib/                ← 📚 SOURCE: Read-only knowledge base
 ├── templates/                ← 📝 SOURCE: Reusable SOP formats
-└── output/                   ← 📦 USER: All generated artifacts
+└── out/                   ← 📦 USER: All generated artifacts
     ├── out_*.md              ← Reports and analyses
     └── log_history/          ← Session telemetry
 ```
@@ -71,7 +71,7 @@ pdes/
 2. **Context:** Drop any raw data files into the `input/` folder.
 3. **Diagnose:** Run `/perceive [area]` to scan your current state.
 4. **Upgrade:** Load your recommended level via `/level g[x]`.
-5. **Execute:** Follow the 6-Phase pipeline to generate trackers in `output/`.
+5. **Execute:** Follow the 6-Phase pipeline to generate trackers in `out/`.
 
 ---
 

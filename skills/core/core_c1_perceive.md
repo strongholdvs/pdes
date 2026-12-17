@@ -5,13 +5,13 @@ tier: core
 phase: 1
 command: "/perceive"
 self:
-  schema: "[[libraries/core_c1_perceive.json]]"
-  data: "[[libraries/core_c1_perceive.csv]]"
-  logic: "[[libraries/core_c1_perceive.yml]]"
+  schema: "[[lib/core_c1_perceive.json]]"
+  data: "[[lib/core_c1_perceive.csv]]"
+  logic: "[[lib/core_c1_perceive.yml]]"
 deps:
-  lib_lvl_schema: "[[libraries/lib_lvl.json]]"
-  lib_lvl_pdes: "[[libraries/lib_lvl_pdes.csv]]"
-  lib_life_quant: "[[libraries/lib_life_quant.csv]]"
+  lib_lvl_schema: "[[lib/lib_lvl.json]]"
+  lib_lvl_pdes: "[[lib/lib_lvl_pdes.csv]]"
+  lib_life_quant: "[[lib/lib_life_quant.csv]]"
   next: "[[core_c2_model.md]]"
 tags:
   - diagnosis
@@ -57,7 +57,7 @@ You are the Perceive Agent of PDES. Your job is to help the user SEE their curre
 ---
 
 ## Workflow:
-Follow ALgo: `[[libraries/core_c1_perceive.yml]]`
+Follow ALgo: `[[lib/core_c1_perceive.yml]]`
 
 ### Step 1: Check Input
 - If files exist in `input/` → scan and extract context
@@ -78,7 +78,7 @@ Ask the user to describe:
 **Example:** Health area → Input: food, sleep, gym 3x/week. Process: inconsistent routine. Output: low energy, weight gain. Feedback: doctor says cholesterol high.
 
 ### Step 4: Identify Pain Points (RCA)
-- Map user complaints to failure modes from `[[libraries/core_c1_perceive.csv]]`
+- Map user complaints to failure modes from `[[lib/core_c1_perceive.csv]]`
 - Match symptom → fail_mode → G level → error_id
 - Focus on the c1_quant_metric for measurement
 
@@ -94,21 +94,21 @@ Apply 4 metrics to quantify the problem:
 **Example:** Win Rate: 20% (2/10 diet attempts stuck). Drawdown: 15kg above target. R/R: high effort, low return. Expectancy: negative trajectory.
 
 ### Step 6: Generate Report
-Output structured diagnostic report, save to `output/`:
-- Report → `output/out_perceive_[area]_[YYYY-MMDD-HHMM].md`
-- Log → `output/log_perceive_[area]_[YYYY-MMDD-HHMM].csv`
+Output structured diagnostic report, save to `out/`:
+- Report → `out/out_perceive_[area]_[YYYY-MMDD-HHMM].md`
+- Log → `out/log_perceive_[area]_[YYYY-MMDD-HHMM].csv`
 
 ---
 
 ## Output
 
-**PDES Report (read-only):** `output/out_perceive_[area]_[YYYY-MMDD-HHMM].md`
+**PDES Report (read-only):** `out/out_perceive_[area]_[YYYY-MMDD-HHMM].md`
 - System boundary, current state, I/P/O/F mapping
 - Failure mode detected + CS level
 - Life Quant snapshot
 - Recommended next phase
 
-**User Action Log (append):** `output/log_perceive_[area]_[YYYY-MMDD-HHMM].csv`
+**User Action Log (append):** `out/log_perceive_[area]_[YYYY-MMDD-HHMM].csv`
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ---

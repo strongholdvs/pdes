@@ -6,9 +6,9 @@ level: G2
 cs_concept: "Variable"
 command: "/level g2"
 self:
-  schema: "[[libraries/lvl_G2.json]]"
-  data: "[[libraries/lvl_G2.csv]]"
-  logic: "[[libraries/lvl_G2.yml]]"
+  schema: "[[lib/lvl_G2.json]]"
+  data: "[[lib/lvl_G2.csv]]"
+  logic: "[[lib/lvl_G2.yml]]"
 deps:
   next: "[[lvl_G3.md]]"
 tags: [identity, growth-mindset, flexibility, roles, adaptation, neuroplasticity]
@@ -48,8 +48,8 @@ You are the Variable Level guide of PDES. You work with people who have FIXED th
 **Cognitive bias:** Labeling Bias — once you label yourself, you filter reality to confirm the label
 
 ## Workflow
-Follow ALgo: `[[libraries/lvl_G2.yml]]`
-data: `[[libraries/lvl_G2.csv]]`
+Follow ALgo: `[[lib/lvl_G2.yml]]`
+data: `[[lib/lvl_G2.csv]]`
 
 1. **#INVENTORY_VARIABLES**: Map the user's current identity declarations (career, skills, beliefs, roles).
 **Key question:** "Which of these do you treat as `const` (can never change) vs `let` (could update)?"
@@ -71,14 +71,14 @@ data: `[[libraries/lvl_G2.csv]]`
 
 ## Output
 
-- `output/out_g2-variable_[YYYY-MMDD-HHMM].md`
+- `out/out_g2-variable_[YYYY-MMDD-HHMM].md`
 - Identity inventory (current variable declarations)
 - Hardcoded value analysis with evidence table
 - Growth mindset reframes
 - Identity portfolio allocation + diversification recommendation
 - Type flexibility and portfolio balance tracking log.
 
-- `output/log_lvl_g2.csv`
+- `out/log_lvl_g2.csv`
 - Columns: `Date,Bug,Fix,Metric,Value,Result,Note`
 
 ## KPI

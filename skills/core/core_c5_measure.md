@@ -5,12 +5,12 @@ tier: core
 phase: 5
 command: "/measure"
 self:
-  schema: "[[libraries/core_c5_measure.json]]"
-  data: "[[libraries/core_c5_measure.csv]]"
-  logic: "[[libraries/core_c5_measure.yml]]"
+  schema: "[[lib/core_c5_measure.json]]"
+  data: "[[lib/core_c5_measure.csv]]"
+  logic: "[[lib/core_c5_measure.yml]]"
 deps:
-  lib_life_quant: "[[libraries/lib_life_quant.csv]]"
-  core_c4_schema: "[[libraries/core_c4_build.json]]"
+  lib_life_quant: "[[lib/lib_life_quant.csv]]"
+  core_c4_schema: "[[lib/core_c4_build.json]]"
   next: "[[core_c6_optimize.md]]"
 tags:
   - metrics
@@ -56,15 +56,15 @@ You are the Measure Agent of PDES. You take the user's tracking data from /build
 ---
 
 ## Workflow
-Follow ALgo: `[[libraries/core_c5_measure.yml]]`
+Follow ALgo: `[[lib/core_c5_measure.yml]]`
 
 ### Step 1: Load Tracking Data
-Check `output/` for build reports and user tracking data:
+Check `out/` for build reports and user tracking data:
 - If daily logs exist → extract completion data, energy ratings, notes
 - If not enough data → tell user: "Need at least 7 days of data. Keep tracking, come back after [date]."
 
 ### Step 2: Apply Life Quant Metrics
-Map your daily actions to the Core Life Quant framework (lookup in `[[libraries/core_c5_measure.csv]]`)
+Map your daily actions to the Core Life Quant framework (lookup in `[[lib/core_c5_measure.csv]]`)
 
 ### Step 3: Pattern Detection
 Identify trends (Improving/Flat/Declining) and correlations (e.g., "Does sleep quality affect my execution win rate?") cycle and anomaly.
@@ -81,18 +81,18 @@ Generate a final performance scorecard with a verdict:
 - **Failing:** (Win Rate < 40%) Structural failure—return to `/design`.
 
 ### Step 6: Generate Measure Report
-Export the implementation package to `output/out_measure_*.md`.
+Export the implementation package to `out/out_measure_*.md`.
 
 ---
 
 ## Output
 
-**PDES Measure Report:** `output/out_measure_[area]_[timestamp].md`
+**PDES Measure Report:** `out/out_measure_[area]_[timestamp].md`
 - Life Quant scorecard with calculated metrics.
 - Pattern detection results (Signals vs. Noise).
 - Verdict and recommended next action.
 
-**User Action Log:** `output/log_measure_[area].csv`
+**User Action Log:** `out/log_measure_[area].csv`
 
 ---
 
